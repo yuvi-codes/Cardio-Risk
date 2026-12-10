@@ -1,0 +1,14 @@
+,full_sample_rank,mean_rank,rank_variance,min_rank,max_rank
+Age,1.0,1.0,0.0,1.0,1.0
+Systolic blood pressure,2.0,2.0,0.0,2.0,2.0
+Lifestyle Risk Score,3.0,3.0,0.0,3.0,3.0
+Male sex,4.0,4.0,0.0,4.0,4.0
+Total cholesterol,5.0,5.0,0.0,5.0,5.0
+Glucose,6.0,6.0,0.0,6.0,6.0
+Hypertension,7.0,7.4,0.2667,7.0,8.0
+Diastolic blood pressure,8.0,7.6,0.2667,7.0,8.0
+Body-mass index,9.0,9.0,0.0,9.0,9.0
+Resting heart rate,10.0,10.0,0.0,10.0,10.0
+On blood-pressure medication,11.0,11.0,0.0,11.0,11.0
+Previous stroke,12.5,12.5,0.0,12.5,12.5
+Diabetes,12.5,12.5,0.0,12.5,12.5

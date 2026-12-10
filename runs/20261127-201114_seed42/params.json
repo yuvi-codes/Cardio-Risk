@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "run_id": "20261127-201114_seed42",
+  "started": "20261127-201114",
+  "environment": {
+    "python": "3.13.3",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "packages": {
+      "numpy": "2.2.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.2.0",
+      "shap": "0.51.0",
+      "MAPIE": "1.4.0",
+      "scipy": "1.15.2",
+      "matplotlib": "3.10.3"
+    }
+  },
+  "config": {
+    "seed": 42,
+    "train_frac": 0.6,
+    "calib_frac": 0.2,
+    "holdout_frac": 0.2,
+    "impute_threshold": 0.05,
+    "cv_folds": 5,
+    "grid_scoring": "roc_auc",
+    "alpha": 0.1,
+    "conformal_mode": "split",
+    "n_bootstrap": 500,
+    "n_range_members": 30,
+    "n_shap_bootstrap": 10,
+    "shap_top_k": 5,
+    "age_bands": [
+      50,
+      60
+    ],
+    "quick": false
+  },
+  "experiments": [
+    "framingham_full",
+    "transfer_harmonised",
+    "cleveland_8feature"
+  ]
+}

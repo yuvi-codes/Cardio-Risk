@@ -1,0 +1,14 @@
+,full_sample_rank,mean_rank,rank_variance,min_rank,max_rank
+Chest pain type = 4.0,1.0,1.0,0.0,1.0,1.0
+Number of major vessels (fluoroscopy),2.0,2.0,0.0,2.0,2.0
+Male sex,3.0,3.0,0.0,3.0,3.0
+Age,4.0,4.0,0.0,4.0,4.0
+ST segment slope = 1.0,5.0,5.0,0.0,5.0,5.0
+Exercise-induced angina,6.0,6.4,0.2667,6.0,7.0
+Maximum heart rate achieved,7.0,6.6,0.2667,6.0,7.0
+ST depression (exercise),8.0,8.0,0.0,8.0,8.0
+ST segment slope = 2.0,9.0,9.3,0.2333,9.0,10.0
+Chest pain type = 3.0,10.0,9.7,0.2333,9.0,10.0
+Chest pain type = 2.0,12.0,12.0,0.0,12.0,12.0
+Chest pain type = 1.0,12.0,12.0,0.0,12.0,12.0
+ST segment slope = 3.0,12.0,12.0,0.0,12.0,12.0

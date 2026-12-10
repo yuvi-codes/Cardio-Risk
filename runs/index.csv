@@ -1,0 +1,8 @@
+run_id,seed,quick,experiments,primary_auc,primary_brier,primary_coverage
+20261127-193830_seed42_quick,42,True,framingham_full transfer_harmonised cleveland_8feature,0.6916,0.12369,0.9132
+20261127-194209_seed42,42,False,framingham_full transfer_harmonised cleveland_8feature,0.7205,0.11431,0.9108
+20261127-195134_seed42_quick,42,True,transfer_harmonised,0.6816,0.12815,0.8962
+20261127-195253_seed42,42,False,framingham_full transfer_harmonised cleveland_8feature,0.7205,0.11431,0.9108
+20261127-195816_seed42,42,False,framingham_full transfer_harmonised cleveland_8feature,0.7205,0.11431,0.9108
+20261127-200607_seed42,42,False,framingham_full transfer_harmonised cleveland_8feature,0.7205,0.11431,0.9108
+20261127-201114_seed42,42,False,framingham_full transfer_harmonised cleveland_8feature,0.7205,0.11431,0.9108

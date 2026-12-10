@@ -1,0 +1,14 @@
+,UCI Cleveland holdout,UCI Hungarian (frozen),UCI Switzerland (frozen),UCI VA Long Beach (frozen),rank_UCI Cleveland holdout,shift_UCI Hungarian (frozen),rank_UCI Hungarian (frozen),shift_UCI Switzerland (frozen),rank_UCI Switzerland (frozen),shift_UCI VA Long Beach (frozen),rank_UCI VA Long Beach (frozen)
+Chest pain type = 4.0,0.2779,0.2768,0.2651,0.2819,1,-0.0011,1,-0.0128,1,0.0039,1
+Number of major vessels (fluoroscopy),0.188,0.1606,0.1785,0.1744,2,-0.0274,2,-0.0095,2,-0.0136,2
+Male sex,0.1439,0.1553,0.1379,0.1342,3,0.0113,3,-0.006,3,-0.0098,3
+Age,0.1005,0.1001,0.0928,0.0954,4,-0.0004,4,-0.0077,4,-0.0051,4
+ST segment slope = 1.0,0.0722,0.0727,0.0801,0.077,5,0.0005,5,0.0078,5,0.0048,5
+Exercise-induced angina,0.053,0.0583,0.0656,0.0672,6,0.0054,7,0.0126,6,0.0143,6
+Maximum heart rate achieved,0.0507,0.0688,0.0605,0.0543,7,0.0181,6,0.0097,7,0.0035,7
+ST depression (exercise),0.0469,0.0444,0.0579,0.0484,8,-0.0025,8,0.011,8,0.0015,8
+ST segment slope = 2.0,0.0342,0.0337,0.0335,0.0345,9,-0.0005,9,-0.0007,9,0.0003,9
+Chest pain type = 3.0,0.0325,0.0291,0.0281,0.0327,10,-0.0034,10,-0.0044,10,1e-04,10
+Chest pain type = 1.0,0.0,0.0,0.0,0.0,12,0.0,12,0.0,12,0.0,12
+Chest pain type = 2.0,0.0,0.0,0.0,0.0,12,0.0,12,0.0,12,0.0,12
+ST segment slope = 3.0,0.0,0.0,0.0,0.0,12,0.0,12,0.0,12,0.0,12

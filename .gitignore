@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.claude/
+# Only the run the deployed models were saved from is kept.
+runs/*
+!runs/index.csv
+!runs/20261127-201114_seed42/
+# Report, slides and screenshots are not needed by the web app.
+docs/

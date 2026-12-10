@@ -1,0 +1,6 @@
+,full_sample_rank,mean_rank,rank_variance,min_rank,max_rank
+Age,1.0,1.0,0.0,1.0,1.0
+Systolic blood pressure,2.0,2.0,0.0,2.0,2.0
+Male sex,3.0,3.0,0.0,3.0,3.0
+Fasting blood sugar > 120 mg/dl,4.0,4.1,0.1,4.0,5.0
+Total cholesterol,5.0,4.9,0.1,4.0,5.0

@@ -1,0 +1,14 @@
+# Exact versions used to train the saved models in models/*.joblib.
+# Keep these pinned: the pickled pipelines need the same scikit-learn / XGBoost.
+numpy==2.2.5
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.2.0
+shap==0.51.0
+MAPIE==1.4.0
+scipy==1.15.2
+matplotlib==3.10.3
+joblib==1.4.2
+altair==5.5.0
+streamlit==1.45.0
+pytest>=8
